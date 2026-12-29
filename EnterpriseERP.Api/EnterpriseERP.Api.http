@@ -1,6 +1,16 @@
 @EnterpriseERP.Api_HostAddress = http://localhost:5033
 
-GET {{EnterpriseERP.Api_HostAddress}}/weatherforecast/
+GET {{EnterpriseERP.Api_HostAddress}}/
+Accept: application/json
+
+###
+
+GET {{EnterpriseERP.Api_HostAddress}}/health/live
+Accept: application/json
+
+###
+
+GET {{EnterpriseERP.Api_HostAddress}}/health/ready
 Accept: application/json
 
 ###
