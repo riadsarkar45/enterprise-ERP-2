@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# Build outputs
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Secrets
+appsettings.Development.json
+secrets.json
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
